@@ -1,5 +1,5 @@
 context:
-  version: "0.69.1"
+  version: "0.70.0"
 
 package:
   name: unpdf-rs
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/iyulab/unpdf/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3c71ad0f15084ab6d6d7aec2a55f212f9b7779805d73c8f54749d2090d25ede9
+  sha256: 3e5cf45e7ea07eaae22b91f461057967abd0a99989f8f5269ed42aff3f88680d
 
 build:
   number: 0
